@@ -99,25 +99,19 @@ Developer docs for Postman/Fern integration:
 * [Document your APIs with Fern](https://learning.postman.com/docs/fern/overview) (Feb 2026)
 * [Document a collection with Fern](https://learning.postman.com/docs/fern/document-a-collection) (Feb 2026)
 
-### Demos
-
-* [Standalone search widget demo](https://github.com/fern-demo/fern-search-widget-demo), plus [documentation](https://buildwithfern.com/learn/docs/ai-features/ask-fern/search-widget)  (April 2026) 
-
-
 ## Google
 
 I wrote internal developer documentation for Google Search from July 2018 to January 2025. Nothing I wrote is public... except for a blog post I wrote back in 2021: [So...what does a technical writer actually do?](https://blog.google/inside-google/life-at-google/sowhat-does-technical-writer-actually-do/)
 
 ## Technical articles on my personal blog
 
-I occasionally write about using tech in my actual life.
+I occasionally write about using tech in my actual life. [Read the archive](/archive/#tech).
 
-* [The case of the disappearing SME meeting](https://devinlogan.org/2026/02/08/smes.html) (Feb 2026)
-* [How I used Claude Code to restructure and redirect files](https://devinlogan.org/2025/08/17/redirects.html) (Aug 2025)
-* [Getting into technical writing: a primer](https://devinlogan.org/2025/05/23/primer.html) – for my personal blog (May 2025)
-* [Using (and not using) Claude to write book reviews](https://devinlogan.org/2025/03/12/aiproofreader.html) (Mar 2025)
-* [Using an LLM to revamp my site](https://devinlogan.org//2025/02/09/jekyll.html) (Feb 2025)
-* [Managing library books on the Kobo Libra H2O](https://devinlogan.org/2025/01/10/librarykobo.html) (Jan 2025)
+## Personal projects
+
+* [This site](/2025/02/09/jekyll.html)!
+* [Resume formatter](https://github.com/devalog/resume) (takes Markdown as input, autogenerates to styled PDF on commit)
+* [Baby name navigator](/baby-names/) (built because I'm obsessed with the Social Security name database but find it frustrating to use)
 
 <script data-goatcounter="https://dlog.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
