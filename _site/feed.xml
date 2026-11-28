@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="http://localhost:4000/feed.xml" rel="self" type="application/atom+xml" /><link href="http://localhost:4000/" rel="alternate" type="text/html" /><updated>2026-11-28T15:22:13-05:00</updated><id>http://localhost:4000/feed.xml</id><title type="html">Devin Logan</title><subtitle></subtitle><author><name> </name></author><entry><title type="html">AI slop and purpose</title><link href="http://localhost:4000/2026/11/28/ai-and-purpose.html" rel="alternate" type="text/html" title="AI slop and purpose" /><published>2026-11-28T00:00:00-05:00</published><updated>2026-11-28T00:00:00-05:00</updated><id>http://localhost:4000/2026/11/28/ai-and-purpose</id><content type="html" xml:base="http://localhost:4000/2026/11/28/ai-and-purpose.html"><![CDATA[<p>Lately I’ve been thinking a lot about AI slop in writing, probably because for the first time ever, I’m writing longform marketing content as my primary job. The LinkedIn algorithm is therefore giving me a lot of B2B content people saying some form of, “I never use AI for [insert some part of the writing process, like first drafts, polishing, writing anything, etc].” Usually the posts go on to say something about how AI is lazy and don’t outsource your thinking, etc.</p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="http://localhost:4000/feed.xml" rel="self" type="application/atom+xml" /><link href="http://localhost:4000/" rel="alternate" type="text/html" /><updated>2026-11-28T15:23:39-05:00</updated><id>http://localhost:4000/feed.xml</id><title type="html">Devin Logan</title><subtitle></subtitle><author><name> </name></author><entry><title type="html">AI slop and purpose</title><link href="http://localhost:4000/2026/11/28/ai-and-purpose.html" rel="alternate" type="text/html" title="AI slop and purpose" /><published>2026-11-28T00:00:00-05:00</published><updated>2026-11-28T00:00:00-05:00</updated><id>http://localhost:4000/2026/11/28/ai-and-purpose</id><content type="html" xml:base="http://localhost:4000/2026/11/28/ai-and-purpose.html"><![CDATA[<p>Lately I’ve been thinking a lot about AI slop in writing, probably because for the first time ever, I’m writing longform marketing content as my primary job. The LinkedIn algorithm is therefore giving me a lot of B2B content people saying some form of, “I never use AI for [insert some part of the writing process, like first drafts, polishing, writing anything, etc].” Usually the posts go on to say something about how AI is lazy and don’t outsource your thinking, etc.</p>
 
 <p>I largely agree with the takes. A few months ago I wrote about how I used <a href="https://buildwithfern.com/post/content-marketing-agents">AI and wrote skills for first drafts of marketing content for Fern</a>. I don’t disagree with that approach either but I just haven’t been doing it as much lately.</p>
 
@@ -372,6 +372,41 @@
     <th>Date completed</th>
     <th>Rating (out of 5)</th>
   </tr>
+<tr data-tags="translated">
+    <td>Late Fame</td>
+    <td>Arthur Schnitzler</td>
+    <td>1895</td>
+    <td>Nov 2026</td>
+    <td>3</td>
+</tr>
+<tr data-tags="translated">
+    <td>Will and Testament</td>
+    <td>Vigdis Hjorth</td>
+    <td>2016</td>
+    <td>Nov 2026</td>
+    <td>3</td>
+</tr>
+<tr>
+    <td>The Shipping News</td>
+    <td>E. Annie Proulx</td>
+    <td>1993</td>
+    <td>Nov 2026</td>
+    <td>4</td>
+</tr>
+<tr data-tags="reread">
+    <td>Pride and Prejudice</td>
+    <td>Jane Austen</td>
+    <td>1813</td>
+    <td>Nov 2026</td>
+    <td>5</td>
+</tr>
+<tr data-tags="reread translated">
+    <td>The True Deceiver</td>
+    <td>Tove Jansson</td>
+    <td>1982</td>
+    <td>Nov 2026</td>
+    <td>5</td>
+</tr>
 <tr>
     <td>Exit Party</td>
     <td>Emily St. John Mandel</td>
