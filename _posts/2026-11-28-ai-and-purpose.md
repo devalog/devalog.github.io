@@ -2,7 +2,7 @@
 layout: post
 title: "AI slop and purpose"
 date: 2026-11-28
-tags: ai
+tags: ai tech
 ---
 
 Lately I’ve been thinking a lot about AI slop in writing, probably because for the first time ever, I'm writing longform marketing content as my primary job. The LinkedIn algorithm is therefore giving me a lot of B2B content people saying some form of, “I never use AI for [insert some part of the writing process, like first drafts, polishing, writing anything, etc].” Usually the posts go on to say something about how AI is lazy and don’t outsource your thinking, etc. 
