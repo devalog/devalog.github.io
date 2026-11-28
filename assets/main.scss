@@ -294,3 +294,42 @@ img {
 #booklist td:nth-child(5) {
   text-align: center;
 }
+
+/* Blog list: tag chips beside post titles */
+.post-title-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.75rem;
+}
+
+.post-title-row h2 {
+  margin-bottom: 0;
+}
+
+.post-tags {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.tag-chip {
+  display: inline-block;
+  font-size: 0.75rem;
+  line-height: 1;
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  background: #eef1f4;
+  color: #555;
+  white-space: nowrap;
+}
+
+.tag-chip:visited {
+  color: #555;
+}
+
+.tag-chip:hover {
+  background: #dde3e9;
+  color: #222;
+  text-decoration: none;
+}

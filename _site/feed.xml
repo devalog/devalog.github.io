@@ -1,4 +1,30 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="http://localhost:4000/feed.xml" rel="self" type="application/atom+xml" /><link href="http://localhost:4000/" rel="alternate" type="text/html" /><updated>2026-11-14T15:21:23-05:00</updated><id>http://localhost:4000/feed.xml</id><title type="html">Devin Logan</title><subtitle></subtitle><author><name> </name></author><entry><title type="html">Networking my way into a new job</title><link href="http://localhost:4000/2026/09/30/new-job.html" rel="alternate" type="text/html" title="Networking my way into a new job" /><published>2026-09-30T00:00:00-04:00</published><updated>2026-09-30T00:00:00-04:00</updated><id>http://localhost:4000/2026/09/30/new-job</id><content type="html" xml:base="http://localhost:4000/2026/09/30/new-job.html"><![CDATA[<p>I left Fern and started a new job a few days ago, a job I got solely from networking.</p>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="http://localhost:4000/feed.xml" rel="self" type="application/atom+xml" /><link href="http://localhost:4000/" rel="alternate" type="text/html" /><updated>2026-11-28T15:22:13-05:00</updated><id>http://localhost:4000/feed.xml</id><title type="html">Devin Logan</title><subtitle></subtitle><author><name> </name></author><entry><title type="html">AI slop and purpose</title><link href="http://localhost:4000/2026/11/28/ai-and-purpose.html" rel="alternate" type="text/html" title="AI slop and purpose" /><published>2026-11-28T00:00:00-05:00</published><updated>2026-11-28T00:00:00-05:00</updated><id>http://localhost:4000/2026/11/28/ai-and-purpose</id><content type="html" xml:base="http://localhost:4000/2026/11/28/ai-and-purpose.html"><![CDATA[<p>Lately I’ve been thinking a lot about AI slop in writing, probably because for the first time ever, I’m writing longform marketing content as my primary job. The LinkedIn algorithm is therefore giving me a lot of B2B content people saying some form of, “I never use AI for [insert some part of the writing process, like first drafts, polishing, writing anything, etc].” Usually the posts go on to say something about how AI is lazy and don’t outsource your thinking, etc.</p>
+
+<p>I largely agree with the takes. A few months ago I wrote about how I used <a href="https://buildwithfern.com/post/content-marketing-agents">AI and wrote skills for first drafts of marketing content for Fern</a>. I don’t disagree with that approach either but I just haven’t been doing it as much lately.</p>
+
+<p>At Extend, I’m in my first explicitly marketing role. I report to the VP of marketing; I attend marketing meetings. <a href="/2026/07/08/one-year.html">At Fern</a> I wrote blog posts and helped with ads, but it was always more of a side gig to my primary role of documentation. When I was <a href="/2026/09/30/new-job.html">looking for a new job</a>, I chose Extend because the role and the company seemed interesting and I was in the mood to try something a bit different. It’s been different for sure!</p>
+
+<h2 id="the-purpose-of-marketing-writing">The purpose of marketing writing</h2>
+
+<p>Marketing writing is a lot different than documentation writing, and one of the primary differences here in 2026 is whether or not using AI to help with the writing is or isn’t helpful in producing a good piece that achieves its purpose.</p>
+
+<p>I feel like there is a lot more resistance to using AI to help with marketing-like content (or at least help with the first drafts, or the angle, etc) than documentation, and I know myself that AI is way less able (or at least efficient) to help me produce something good for marketing vs. something good for documentation. My thesis is that it comes down to the purpose of the writing. In a product launch blog, for example, the overarching purpose is to convince someone that your product or whatever you’re launching will fix an existing pain point that the reader has. A secondary purpose is likely that even if you don’t have that pain point, you’ll remember the company if you do in the future. A technical blog article, another piece of (more subtle) marketing, has the goal of convincing the reader that you, the company, think about hard engineering problems in an interesting (right) way. Therefore we can solve your pain point that we’ll enumerate in our next launch blog!</p>
+
+<h2 id="the-purpose-of-documentation">The purpose of documentation</h2>
+
+<p>The purpose of documentation is different. It’s not to convince someone to empathize with you or your product. A documentation reader has already bought or is at least already trying to use your product. They have acknowledged that your product solves a pain point and now they want to use it! They’ve already done the thing that a marketing article on the same topic would try to get them to do. The goal here, in this case, is proving we can solve the pain point by getting you the right information as quickly as possible. And the fact that many documentation readers are AI or humans feeding the instructions directly into AI makes the point even clearer. Personality is out, dry clarity is in. That’s how your documentation stands out as good, whereas your marketing content stands out as good if it’s able to bring that super elusive combination of angle, clarity, personability, and brand. In short: emotion!</p>
+
+<p>AI slop documentation is characterized, in my own <a href="/portfolio">extensive experience</a>, by verbosity to the point of lack of clarity. Technical marketing can I suppose suffer from the same ailment but by and large, AI slop marketing content’s primary flaw is that it isn’t convincing. It’s cringe or not compelling or boring or desperate, or bitter, or overly familiar with the reader. It exudes or produces in readers the wrong emotions. Opinions are always way more cringe.</p>
+
+<p>The human touch, the human touch! The holy grail of any kind of B2B writing, certainly! Not for documentation though, in fact, I will argue that human touch in documentation is fundamentally bad writing. You don’t need a human touch if you’re instructing someone how to update their DNS record and in fact it’s pretty annoying if personality is taking away from clarity.</p>
+
+<h2 id="conclusion-use-ai">Conclusion: use AI?</h2>
+
+<p>I guess in light of all of this, I have zero qualms about using AI for first drafts of documentation, given a tuned setup with AGENTS.md and stuff like that. I have increasing qualms about using AI on first drafts for marketing content. Qualms maybe isn’t even the right word though, because while part of it is existential (my byline is on it! I want to <a href="/2025/03/12/aiproofreader.html">write good stuff that feels like a human wrote it</a>!), a bigger part of it is about efficiency. AI is good at helping me learn about a topic I don’t have background in so I can adequately piece together an outline or understand a transcript. It’s good at sorting through an information dump of documents and repos that will contribute to the technical angle of a piece, but are not the primary source of information. (All things I’ve done lately!) It’s not great at taking a transcript and spitting out a whole piece.</p>
+
+<p>Lately, the approach I’ve been trying is: given a transcript and a published blog or two that serve as good examples, AI helps me ideate on a good outline for the piece and sort the transcript into rough sections. I then make notes myself on each section and just kind of word vomit some things together on angle, and then section by section, go through with AI and iterate. But how much do I make my thoughts polished before iterating? That’s the question!</p>
+
+<script data-goatcounter="https://dlog.goatcounter.com/count" async="" src="//gc.zgo.at/count.js"></script>]]></content><author><name> </name></author><category term="ai" /><category term="tech" /><summary type="html"><![CDATA[Lately I’ve been thinking a lot about AI slop in writing, probably because for the first time ever, I’m writing longform marketing content as my primary job. The LinkedIn algorithm is therefore giving me a lot of B2B content people saying some form of, “I never use AI for [insert some part of the writing process, like first drafts, polishing, writing anything, etc].” Usually the posts go on to say something about how AI is lazy and don’t outsource your thinking, etc.]]></summary></entry><entry><title type="html">Networking my way into a new job</title><link href="http://localhost:4000/2026/09/30/new-job.html" rel="alternate" type="text/html" title="Networking my way into a new job" /><published>2026-09-30T00:00:00-04:00</published><updated>2026-09-30T00:00:00-04:00</updated><id>http://localhost:4000/2026/09/30/new-job</id><content type="html" xml:base="http://localhost:4000/2026/09/30/new-job.html"><![CDATA[<p>I left Fern and started a new job a few days ago, a job I got solely from networking.</p>
 
 <h2 id="my-first-experience-with-finding-a-new-job">My first experience with finding a new job</h2>
 
@@ -303,7 +329,7 @@
 
 <p>Looking ahead to 2026. I don’t like to set number goals because it makes reading less enjoyable for me. But next year I’d like to read at least a couple of books from my backlog shelf. Maybe 2026 is the year for <em>Comanche Empire</em>?</p>
 
-<script data-goatcounter="https://dlog.goatcounter.com/count" async="" src="//gc.zgo.at/count.js"></script>]]></content><author><name> </name></author><category term="recaps" /><category term="books" /><summary type="html"><![CDATA[I finished 76 books this year, my highest year since I started tracking back in 2020. (And by a substantial amount––my second-highest year was in 2021 when I read 56 books.) I wasn’t working Jan-June, but my reading was actually consistent the entire year (no spike for those months). I have a toddler and a slightly-more-than-half-time job, so I’m really proud I was able to carve out time for reading despite more non-negotiable obligations than I’ve ever had.]]></summary></entry><entry><title type="html">You already have everything you need: modern romance in *The Materialists* and *Writers and Lovers*</title><link href="http://localhost:4000/2025/12/23/exhaustion.html" rel="alternate" type="text/html" title="You already have everything you need: modern romance in *The Materialists* and *Writers and Lovers*" /><published>2025-12-23T00:00:00-05:00</published><updated>2025-12-23T00:00:00-05:00</updated><id>http://localhost:4000/2025/12/23/exhaustion</id><content type="html" xml:base="http://localhost:4000/2025/12/23/exhaustion.html"><![CDATA[<p>I recently watched the movie <em>The Materialists</em> (2025) and read the book <em>Writers and Lovers</em> (2020). Both pieces have very similar, and very of-the-moment, takes on money, men, and exhaustion.</p>
+<script data-goatcounter="https://dlog.goatcounter.com/count" async="" src="//gc.zgo.at/count.js"></script>]]></content><author><name> </name></author><category term="recaps" /><category term="books" /><summary type="html"><![CDATA[I finished 76 books this year, my highest year since I started tracking back in 2020. (And by a substantial amount––my second-highest year was in 2021 when I read 56 books.) I wasn’t working Jan-June, but my reading was actually consistent the entire year (no spike for those months). I have a toddler and a slightly-more-than-half-time job, so I’m really proud I was able to carve out time for reading despite more non-negotiable obligations than I’ve ever had.]]></summary></entry><entry><title type="html">You already have everything you need</title><link href="http://localhost:4000/2025/12/23/exhaustion.html" rel="alternate" type="text/html" title="You already have everything you need" /><published>2025-12-23T00:00:00-05:00</published><updated>2025-12-23T00:00:00-05:00</updated><id>http://localhost:4000/2025/12/23/exhaustion</id><content type="html" xml:base="http://localhost:4000/2025/12/23/exhaustion.html"><![CDATA[<p>I recently watched the movie <em>The Materialists</em> (2025) and read the book <em>Writers and Lovers</em> (2020). Both pieces have very similar, and very of-the-moment, takes on money, men, and exhaustion.</p>
 
 <h2 id="the-setups">The setups</h2>
 
@@ -3054,68 +3080,4 @@
 
 <script src="/assets/booklist.js"></script>
 
-<script data-goatcounter="https://dlog.goatcounter.com/count" async="" src="//gc.zgo.at/count.js"></script>]]></content><author><name> </name></author><category term="books" /><summary type="html"><![CDATA[All the books I’ve read since January 2020. Click a column header to sort; type in the boxes below the headers to filter.]]></summary></entry><entry><title type="html">How I used Claude Code to restructure and redirect files</title><link href="http://localhost:4000/2025/08/17/redirects.html" rel="alternate" type="text/html" title="How I used Claude Code to restructure and redirect files" /><published>2025-08-17T00:00:00-04:00</published><updated>2025-08-17T00:00:00-04:00</updated><id>http://localhost:4000/2025/08/17/redirects</id><content type="html" xml:base="http://localhost:4000/2025/08/17/redirects.html"><![CDATA[<p>Any technical writer working on a large documentation site with legacy docs knows the pain of site reorganization projects.</p>
-
-<p>When you have a documentation site that needs structural changes, making these changes involves a lot of small steps. There are old docs that need to be revamped or even deleted. Sometimes the file name needs to be changed even if some of the page content can be salvaged. You might end up breaking up big files into smaller ones or merging smaller files into big ones. When you make these types of file changes, you need to redirect users from old URLs to new ones so your changes don’t introduce a bunch of broken links. You probably also need to update your navigation or sitemap file so it’s clear how to navigate everything. In my previous position at Google, I had to do this kind of work as part of basically every project I worked on – it was always a long, arduous task that didn’t seem worth my time.</p>
-
-<p>I recently did this kind of file restructuring as part of my current freelance gig at <a href="https://buildwithfern.com/learn/home">Fern</a>. This time around, though, I have Claude Code, and it made everything easier.</p>
-
-<h2 id="the-challenge">The challenge</h2>
-
-<p><a href="https://buildwithfern.com/learn/api-definitions/overview/what-is-an-api-definition">Fern</a> has five API definition options, and each option has roughly parallel docs. I’d already restructured this content into a single API Definitions section – I mainly used existing content, but significantly revamped the section-level overview pages.</p>
-
-<p><img src="/assets/redirects/api-def-section.png" alt="API Definitions section" /></p>
-
-<p>However, there was an issue in the Extensions section of each API definition. For all of the API Definitions (the fifth, Fern Definition, has native support so extensions aren’t necessary by design), you can use a bunch of extensions to further configure your spec and output a higher quality SDK. Things like adding examples, error handling, configuring custom names, etc. These are small things that can make a big difference for SDK readability.</p>
-
-<p>Four API definitions (OpenAPI, AsyncAPI, OpenRPC, and gRPC) each had an Extensions section containing three pages – Audience, SDK Method Names, SDK Parameter Names, and… Other. The “Other” page was a catchall of all the (you guessed it) other parameter names you could use:</p>
-
-<p><img src="/assets/redirects/old-others-page.png" alt="Original Others page" /></p>
-
-<p>Also, it wasn’t clear at a glance what content these pages contained:</p>
-
-<p><img src="/assets/redirects/old-left-nav.png" alt="How the old left nav looked" class="smaller-image" /></p>
-
-<h2 id="the-solution">The solution</h2>
-
-<p>Looking at the problem, there were basically two ways to solve this. We could either put everything on one long ctrl-f-able page, or break everything up into small pages (per extension). A deep dive into the pros and cons of these two options is very much out of scope for this article, as the point here is the how, not the why – we chose to break everything up into smaller pages.</p>
-
-<h2 id="using-claude-code-to-make-this-easier">Using Claude Code to make this easier</h2>
-
-<p>Claude did this task pretty well right from the first prompt – I did a little refining with the descriptions and overview content, but the actual core task of breaking up files, creating new files, adding the correct old content into the new files, updating the section-level <code class="language-plaintext highlighter-rouge">yml</code> file, and adding redirects worked great and saved me a lot of time.</p>
-
-<p>I (and Claude Code) broke the task down into a few subtasks:</p>
-
-<h3 id="break-up-pages">Break up pages</h3>
-
-<p>First, Claude broke up the <code class="language-plaintext highlighter-rouge">others.mdx</code> page into one small page per extension, using the same style I used for the first few OpenAPI extensions. That style included adding a <code class="language-plaintext highlighter-rouge">title</code> and <code class="language-plaintext highlighter-rouge">description</code> in the page’s frontmatter. Each <code class="language-plaintext highlighter-rouge">others.mdx</code> had roughly 4-15 extensions, but it varies a lot.</p>
-
-<p><img src="/assets/redirects/new-page-output.png" alt="Claude makes a new page" /></p>
-
-<h3 id="add-an-overview-page">Add an overview page</h3>
-
-<p>Claude added a new overview page for each definition’s extension section. This overview included a reference table that listed all of the extensions for that definition, with a brief description and links to the relevant documentation. The overview pages also explained the two methods for configuring extensions (overlaying in an overrides file or embedding directly in the main definition file).</p>
-
-<p><img src="/assets/redirects/new-overview.png" alt="How the new overview page looks" /></p>
-
-<h3 id="update-the-navigation-file">Update the navigation file</h3>
-
-<p>For each definition, Claude added all of the new extension pages, plus the overview, to the <code class="language-plaintext highlighter-rouge">api-def.yml</code> file. This file configures the left nav for the entire API Definitions section.</p>
-
-<p><img src="/assets/redirects/navigation-suggested-edit.png" alt="Claude's navigation suggested edit" /></p>
-
-<h3 id="set-up-redirects">Set up redirects</h3>
-
-<p>Claude updated the site-level redirects file to account for the deleted <code class="language-plaintext highlighter-rouge">others.mdx</code> pages. Any links to the old <code class="language-plaintext highlighter-rouge">others.mdx</code> pages now get redirected to the extensions overview page for the respective API definition.</p>
-
-<p><img src="/assets/redirects/redirect-suggested-edit.png" alt="Claude's navigation suggested edit" /></p>
-
-<h2 id="conclusion">Conclusion</h2>
-
-<p>Sites change, content shifts, and restructuring changes are almost always going to be necessary for any decently sized documentation site. It’s hard to completely future-proof such navigation changes and probably not even worth the effort (or much effort) to try. Claude Code makes it easy to cope with these kinds of changes when they come up.</p>
-
-<p>I estimate this end-to-end task, with Claude Code, took me about an hour. But the bulk of that work was initially figuring out what I wanted to do, and then finetuning the overview page text at the end. The middle part of the project, i.e. all of the file restructuring, took me very little time. I think this entire task would have taken me at least 2-3 hours to do manually, and I’m sure I would have introduced more errors.</p>
-
-<p>And finally, credit where credit is due: thanks to <a href="https://www.echevarria.io/">my husband</a> who raved about Claude Code a few weeks ago for engineering tasks and inspired me to give it a shot for my own work. Turns out it’s pretty great for technical writing workflows too.</p>
-
-<script data-goatcounter="https://dlog.goatcounter.com/count" async="" src="//gc.zgo.at/count.js"></script>]]></content><author><name> </name></author><category term="ai" /><category term="tech" /><summary type="html"><![CDATA[Any technical writer working on a large documentation site with legacy docs knows the pain of site reorganization projects.]]></summary></entry></feed>
+<script data-goatcounter="https://dlog.goatcounter.com/count" async="" src="//gc.zgo.at/count.js"></script>]]></content><author><name> </name></author><category term="books" /><summary type="html"><![CDATA[All the books I’ve read since January 2020. Click a column header to sort; type in the boxes below the headers to filter.]]></summary></entry></feed>

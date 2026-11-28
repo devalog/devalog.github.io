@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "You already have everything you need: modern romance in *The Materialists* and *Writers and Lovers*"
+title: "You already have everything you need"
 date: 2025-12-23
 tags: recaps books
 ---
