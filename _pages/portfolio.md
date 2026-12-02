@@ -8,8 +8,9 @@ custom_css_class: portfolio-page
 
 ## Extend
 
-I write technical marketing content for Extend. This is a mix of sole authorship and collaborative writing. I make all of my own graphics (animations + still images). 
+I write technical marketing content for Extend. This is a mix of sole authorship and collaborative writing, and I usually do some of the graphics (animations + still) too.
 
+* [How to measure document processing accuracy beyond benchmarks](https://www.extend.ai/resources/how-to-measure-document-processing-accuracy-beyond-benchmarks) (Nov 2026)
 * [How we built Extend's internal GTM system](https://www.extend.ai/resources/how-we-built-extends-gtm-system) (Nov 2026)
 * [How we made table parsing 4x faster with DFlash](https://www.extend.ai/resources/table-parsing-with-dflash) (Nov 2026)
 * [The history of OCR: from reading characters to understanding documents](https://www.extend.ai/resources/history-of-ocr) (Oct 2026)
