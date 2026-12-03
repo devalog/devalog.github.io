@@ -65,3 +65,6 @@ If you have not received your passport after two weeks, contact the National Pas
 \*\*If you submitted your application at a U.S. embassy or consulate, the mailing date in this status update is the date we mailed your passport to the embassy or consulate, not to you. It may take two weeks to arrive there. Once the embassy or consulate receives it, they will deliver it to you based on local procedures.
 {% endcapture %}
 {% include email.html label="Claude's edit (218 words)" from="DoNotReply@state.gov" subject="Passport Application Status" body=ai_edit %}
+
+<script data-goatcounter="https://dlog.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
