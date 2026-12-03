@@ -1,0 +1,11 @@
+<div class="email-box">
+  {% if include.label %}<div class="email-label">{{ include.label }}</div>{% endif %}
+  <div class="email-header">
+    {% if include.from %}<div class="email-field"><span class="email-key">From</span><span>{{ include.from }}</span></div>{% endif %}
+    {% if include.to %}<div class="email-field"><span class="email-key">To</span><span>{{ include.to }}</span></div>{% endif %}
+    {% if include.subject %}<div class="email-field email-subject"><span class="email-key">Subject</span><span>{{ include.subject }}</span></div>{% endif %}
+  </div>
+  <div class="email-body">
+    {{ include.body | markdownify }}
+  </div>
+</div>

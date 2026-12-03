@@ -994,4 +994,60 @@ img {
   text-decoration: none;
 }
 
+/* Email box (include email.html) */
+.email-box {
+  max-width: 600px;
+  margin: 1.5rem auto;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+  overflow: hidden;
+}
+
+.email-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #6c757d;
+  background: #f1f3f5;
+  padding: 0.4rem 1rem;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.email-header {
+  background: #f8f9fa;
+  border-bottom: 1px solid #e9ecef;
+  padding: 0.6rem 1rem;
+  font-size: 0.9em;
+}
+
+.email-field {
+  display: flex;
+  gap: 0.75rem;
+  padding: 0.15rem 0;
+  color: #333;
+}
+
+.email-key {
+  flex: 0 0 4.5em;
+  color: #888;
+}
+
+.email-subject {
+  font-weight: 600;
+}
+
+.email-body {
+  padding: 1rem 1.25rem;
+  max-height: 320px;
+  overflow-y: auto;
+  font-size: 0.9em;
+}
+
+.email-body > :last-child {
+  margin-bottom: 0;
+}
+
 /*# sourceMappingURL=main.css.map */
