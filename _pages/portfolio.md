@@ -17,8 +17,10 @@ I write technical marketing content for Extend. This is a mix of sole authorship
 
 ## Trace
 
-I write developer documentation and customer blog posts for Trace. 
+I write developer documentation for Trace. 
 
+* [Getting started](https://securewithtrace.com/docs/getting-started) (Dec 2026)
+* [PR reviewer](https://securewithtrace.com/docs/pr-reviewer) (Nov 2026)
 * [Continuous coverage](https://securewithtrace.com/docs/pentest/continuous) (Nov 2026)
 * [Weekly changelog](https://securewithtrace.com/changelog) (ongoing)
 
