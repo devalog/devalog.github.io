@@ -32,7 +32,7 @@ redirect_from:
         </span>
         {% endif %}
       </div>
-      <p>{{ post.excerpt }}</p>
+      {{ post.excerpt }}
     </article>
   {% endif %}
 {% endfor %}
