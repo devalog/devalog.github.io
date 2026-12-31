@@ -112,7 +112,7 @@ I occasionally write about using tech in my actual life. [Read the archive](/arc
 
 ## Personal projects
 
-* [This site](/2025/02/09/jekyll.html)!
+* [This site](/2025/02/09/jekyll)!
 * [Resume formatter](https://github.com/devalog/resume) (takes Markdown as input, autogenerates to styled PDF on commit)
 * [Baby name navigator](/baby-names/) (built because I'm obsessed with the Social Security name database but find it frustrating to use)
 

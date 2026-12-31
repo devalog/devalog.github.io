@@ -28,6 +28,7 @@ linkedin_username: devinlogan
 github_username: devalog
 
 # Build settings
+permalink: /:categories/:year/:month/:day/:title
 theme: minima
 plugins:
   - jekyll-feed

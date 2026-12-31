@@ -13,7 +13,7 @@ Then, I fed the whole piece into Claude and asked Claude to give me "light proof
 
 ## Editing my piece on *The Count of Monte Cristo*
 
-I wrote a [piece on The Count of Monte Cristo](https://devinlogan.org/2025/02/17/montecristo.html) and asked Claude to give me "light proofreading and minor suggestions." 
+I wrote a [piece on The Count of Monte Cristo](https://devinlogan.org/2025/02/17/montecristo) and asked Claude to give me "light proofreading and minor suggestions." 
 
 ![Claude's suggestions for Monte Cristo piece](/assets/aiproofreader/montecristo.png)
 
@@ -27,7 +27,7 @@ I also asked Claude to help me come up with a title for the piece. I didn't end 
 
 ## Editing my piece on *The True Deceiver*
 
-I was so pleased with the experience that I asked Claude to do the same thing for [my article on The True Deceiver](https://devinlogan.org/2025/02/21/truedeceiver.html). 
+I was so pleased with the experience that I asked Claude to do the same thing for [my article on The True Deceiver](https://devinlogan.org/2025/02/21/truedeceiver). 
 
 ![Claude's suggestions for True Deceiver piece](/assets/aiproofreader/truedeceiver.png)
 
